@@ -1,0 +1,15 @@
+# .NET
+LoginApi/bin/
+LoginApi/obj/
+
+# Angular
+LoginAngular/node_modules/
+LoginAngular/dist/
+
+# archivos basura
+*.dll
+*.exe
+*.pdb
+
+# VS Code
+.vscode/

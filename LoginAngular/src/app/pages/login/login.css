@@ -1,0 +1,50 @@
+.fondo{
+    min-height: 100vh;
+
+    background: linear-gradient(
+        135deg,
+        #0f172a,
+        #1d4ed8,
+        #6366f1
+    );
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.contenedor-login{
+    width: 100%;
+    max-width: 450px;
+}
+
+.tarjeta{
+    border: none;
+    border-radius: 25px;
+}
+
+.titulo{
+    text-align: center;
+    color: #1e3a8a;
+    font-weight: bold;
+}
+
+.subtitulo{
+    text-align: center;
+    color: gray;
+}
+
+.form-control{
+    border-radius: 15px;
+}
+
+.boton{
+    border-radius: 15px;
+    font-size: 18px;
+}
+
+.texto-inferior{
+    text-align: center;
+    color: gray;
+    font-size: 14px;
+}

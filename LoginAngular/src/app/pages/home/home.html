@@ -1,0 +1,199 @@
+<div class="contenedor">
+
+    <!-- Menú lateral -->
+    <div class="sidebar">
+
+        <h2>UNIANDES</h2>
+
+        <hr>
+
+        <button class="menu-btn">
+            🏠 Inicio
+        </button>
+
+        <button class="menu-btn">
+            📚 Mis Deberes
+        </button>
+
+        <button class="menu-btn">
+            📅 Calendario
+        </button>
+
+        <button class="menu-btn">
+            📖 Materias
+        </button>
+
+        <button class="menu-btn">
+            📊 Reportes
+        </button>
+
+        <button class="menu-btn">
+            👤 Perfil
+        </button>
+
+        <button
+            class="btn btn-danger w-100 mt-4"
+            (click)="cerrarSesion()">
+
+            🚪 Cerrar sesión
+
+        </button>
+
+    </div>
+
+
+    <!-- Contenido -->
+    <div class="contenido">
+
+        <div class="encabezado">
+
+            <div>
+
+                <h2>
+                    Bienvenido, {{usuario}}
+                </h2>
+
+                <p>
+                    Sistema de Gestión de Deberes
+                </p>
+
+            </div>
+
+        </div>
+
+
+        <div class="card principal shadow">
+
+            <div class="card-body">
+
+                <h1>
+                    Universidad UNIANDES
+                </h1>
+
+                <h4>
+                    Sistema Académico Estudiantil
+                </h4>
+
+                <br>
+
+                <p>
+
+                    Bienvenido al sistema académico de la Universidad UNIANDES.
+
+                    Esta plataforma permite a los estudiantes gestionar sus tareas,
+                    consultar información académica, revisar actividades pendientes
+                    y llevar un mejor control de su desempeño.
+
+                </p>
+
+                <hr>
+
+                <h5>
+                    Fecha y hora de inicio de sesión
+                </h5>
+
+                <p>
+
+                    {{fechaActual}}
+
+                </p>
+
+            </div>
+
+        </div>
+
+        <div class="row mt-4">
+
+            <div class="col-md-3">
+
+                <div class="card tarjeta1 shadow">
+
+                    <div class="card-body">
+
+                        <h1>5</h1>
+
+                        <h5>
+                            Materias Activas
+                        </h5>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+            <div class="col-md-3">
+
+                <div class="card tarjeta2 shadow">
+
+                    <div class="card-body">
+
+                        <h1>12</h1>
+
+                        <h5>
+                            Deberes Pendientes
+                        </h5>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+            <div class="col-md-3">
+
+                <div class="card tarjeta3 shadow">
+
+                    <div class="card-body">
+
+                        <h1>3</h1>
+
+                        <h5>
+                            Eventos Próximos
+                        </h5>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+            <div class="col-md-3">
+
+                <div class="card tarjeta4 shadow">
+
+                    <div class="card-body">
+
+                        <h1>95%</h1>
+
+                        <h5>
+                            Progreso General
+                        </h5>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+        </div>
+
+        <footer class="mt-5">
+
+            <hr>
+
+            <p>
+
+                Hecho para los estudiantes de UNIANDES
+
+                <br>
+
+                © 2026 Universidad UNIANDES
+
+            </p>
+
+        </footer>
+
+    </div>
+
+</div>
